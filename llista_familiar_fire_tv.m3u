@@ -1,0 +1,113 @@
+#EXTM3U
+
+#--- ESTATALS ---
+#EXTINF:-1 group-title="ESTATALS",La 1
+https://cdn.jsdelivr.net/gh/FreakinGuns/listacanalestdtiptv@main/manifests/la1.mpd
+#EXTINF:-1 group-title="ESTATALS",La 2
+https://cdn.jsdelivr.net/gh/FreakinGuns/listacanalestdtiptv@main/manifests/la2.mpd
+#EXTINF:-1 group-title="ESTATALS",Antena 3
+https://cdn.jsdelivr.net/gh/FreakinGuns/listacanalestdtiptv@main/manifests/a3.mpd
+#EXTINF:-1 group-title="ESTATALS",Cuatro
+https://cdn.jsdelivr.net/gh/FreakinGuns/listacanalestdtiptv@main/manifests/cuatro.mpd
+#EXTINF:-1 group-title="ESTATALS",Telecinco
+https://cdn.jsdelivr.net/gh/FreakinGuns/listacanalestdtiptv@main/manifests/t5.mpd
+#EXTINF:-1 group-title="ESTATALS",La Sexta
+https://cdn.jsdelivr.net/gh/FreakinGuns/listacanalestdtiptv@main/manifests/la6.mpd
+#EXTINF:-1 group-title="ESTATALS",Nova
+https://cdn.jsdelivr.net/gh/FreakinGuns/listacanalestdtiptv@main/manifests/nova.mpd
+#EXTINF:-1 group-title="ESTATALS",Neox
+https://cdn.jsdelivr.net/gh/FreakinGuns/listacanalestdtiptv@main/manifests/neox.mpd
+#EXTINF:-1 group-title="ESTATALS",Divinity
+https://cdn.jsdelivr.net/gh/FreakinGuns/listacanalestdtiptv@main/manifests/dvnty.mpd
+#EXTINF:-1 group-title="ESTATALS",FDF
+https://cdn.jsdelivr.net/gh/FreakinGuns/listacanalestdtiptv@main/manifests/fdf.mpd
+#EXTINF:-1 group-title="ESTATALS",Atreseries
+https://cdn.jsdelivr.net/gh/FreakinGuns/listacanalestdtiptv@main/manifests/a3s.mpd
+#EXTINF:-1 group-title="ESTATALS",MEGA
+https://cdn.jsdelivr.net/gh/FreakinGuns/listacanalestdtiptv@main/manifests/mega.mpd
+#EXTINF:-1 group-title="ESTATALS",Energy
+https://cdn.jsdelivr.net/gh/FreakinGuns/listacanalestdtiptv@main/manifests/energy.mpd
+#EXTINF:-1 group-title="ESTATALS",Teledeporte
+https://cdn.jsdelivr.net/gh/FreakinGuns/listacanalestdtiptv@main/manifests/tdp.mpd
+#EXTINF:-1 group-title="ESTATALS",Canal 24h
+https://cdn.jsdelivr.net/gh/FreakinGuns/listacanalestdtiptv@main/manifests/24h.mpd
+#EXTINF:-1 group-title="ESTATALS",Be Mad
+https://cdn.jsdelivr.net/gh/FreakinGuns/listacanalestdtiptv@main/manifests/bmad.mpd
+
+#--- INFANTILS ---
+#EXTINF:-1 group-title="INFANTILS",Clan
+https://ztnr.rtve.es/ztnr/5466990.m3u8
+#EXTINF:-1 group-title="INFANTILS",SX3
+https://directes-tv-cat.3catdirectes.cat/live-content/super3-hls/master.m3u8
+#EXTINF:-1 group-title="INFANTILS",Infantil Canal Extremadura
+https://cdn-canalextremadura.watchity.net/fast2/master.m3u8
+#EXTINF:-1 group-title="INFANTILS",EnerGeek Retro HD
+https://cl-2.backend.energeek.cl/bkp/egretroweb/index.m3u8?token=TDTCh4nnelsES
+#EXTINF:-1 group-title="INFANTILS",EnerGeek Fan HD
+https://cl-2.backend.energeek.cl/bkp/egfanweb/index.m3u8?token=TDTCh4nnelsES
+
+#--- CINEMA, SERIES, DOCUMENTALS I ALTRES ---
+#EXTINF:-1 group-title="CINEMA, SERIES, DOCUMENTALS I ALTRES",BOM Cine
+https://squirrel.cdn.plenitas.pro/bomcine/hls/master.m3u8
+#EXTINF:-1 group-title="CINEMA, SERIES, DOCUMENTALS I ALTRES",El Toro TV
+https://streaming-1.eltorotv.com/lb0/eltorotv-streaming-web/index.m3u8
+#EXTINF:-1 group-title="CINEMA, SERIES, DOCUMENTALS I ALTRES",TRECE
+https://play.cdn.enetres.net/091DB7AFBD77442B9BA2F141DCC182F5021/021/playlist.m3u8
+#EXTINF:-1 group-title="CINEMA, SERIES, DOCUMENTALS I ALTRES",Euronews
+https://69c8e7fb.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/WGlhb21pLWV1X0V1cm9uZXdzU3BhbmlzaF9ITFM/playlist.m3u8
+#EXTINF:-1 group-title="CINEMA, SERIES, DOCUMENTALS I ALTRES",El País
+https://d2epgk1fomaa1g.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-9n8y4tw0bk3an/live/fast-channel-el-pais/fast-channel-el-pais.m3u8
+#EXTINF:-1 group-title="CINEMA, SERIES, DOCUMENTALS I ALTRES",El Confidencial
+https://sis-global.prod.samsungtv.plus/v1/tvpprd/sc-bmo0niz694whx.m3u8
+#EXTINF:-1 group-title="CINEMA, SERIES, DOCUMENTALS I ALTRES",Negocios TV
+https://negociostv-negociostv-samsunges.amagi.tv/hls/amagi_hls_data_negociost-negociostv-samsunges/CDN/playlist.m3u8
+#EXTINF:-1 group-title="CINEMA, SERIES, DOCUMENTALS I ALTRES",Vinx TV
+https://live.enfoque.media:5443/live/streams/vinxtv.m3u8
+#EXTINF:-1 group-title="CINEMA, SERIES, DOCUMENTALS I ALTRES",Futsalmafer.tv
+https://play.agenciastreaming.com:8081/futsalmafertv/index.m3u8
+#EXTINF:-1 group-title="CINEMA, SERIES, DOCUMENTALS I ALTRES",Horse TV
+https://squirrel.cdn.plenitas.pro/hprse-es/hls/master.m3u8
+#EXTINF:-1 group-title="CINEMA, SERIES, DOCUMENTALS I ALTRES",Nautical Channel
+https://squirrel.cdn.plenitas.pro/nautical-es/hls/master.m3u8
+
+#--- CATALUNYA ---
+#EXTINF:-1 group-title="CATALUNYA",TV3
+https://directes3-tv-cat.3catdirectes.cat/live-content/tv3-hls/master.m3u8
+#EXTINF:-1 group-title="CATALUNYA",33
+https://directes-tv-cat.3catdirectes.cat/live-content/c33-super3-hls/master.m3u8
+#EXTINF:-1 group-title="CATALUNYA",3CatInfo
+https://directes-tv-cat.3catdirectes.cat/live-content/canal324-hls/master.m3u8
+#EXTINF:-1 group-title="CATALUNYA",Esport3
+https://directes-tv-cat.3catdirectes.cat/live-origin/esport3-hls/master.m3u8
+#EXTINF:-1 group-title="CATALUNYA",3Cat Exclusiu 1
+https://directes-tv-cat.3catdirectes.cat/live-content/oca1-hls/master.m3u8
+#EXTINF:-1 group-title="CATALUNYA",3Cat Exclusiu 2
+https://directes-tv-cat.3catdirectes.cat/live-content/oca2-hls/master.m3u8
+#EXTINF:-1 group-title="CATALUNYA",3Cat Exclusiu 3
+https://directes-tv-cat.3catdirectes.cat/live-content/oca3-hls/master.m3u8
+#EXTINF:-1 group-title="CATALUNYA",3Cat Exclusiu 4
+https://directes-tv-cat.3catdirectes.cat/live-content/oca4-hls/master.m3u8
+#EXTINF:-1 group-title="CATALUNYA",3Cat Anime
+https://directes-tv-cat.3catdirectes.cat/live-content/tem2-hls/master.m3u8
+#EXTINF:-1 group-title="CATALUNYA",3Cat Doraemon
+https://fast-tailor.3catdirectes.cat/v1/channel/doraemon/hls.m3u8
+#EXTINF:-1 group-title="CATALUNYA",3Cat Càmeres del temps
+https://directes-tv-cat.3catdirectes.cat/live-content/beauties-hls/master.m3u8
+#EXTINF:-1 group-title="CATALUNYA",3Cat Joc de Cartes
+https://fast-tailor.3catdirectes.cat/v1/channel/joc-de-cartes/hls.m3u8
+#EXTINF:-1 group-title="CATALUNYA",3Cat Plats bruts
+https://fast-tailor.3catdirectes.cat/v1/channel/ccma-channel2/hls.m3u8
+#EXTINF:-1 group-title="CATALUNYA",3Cat Vinagreta
+https://fast-tailor.3catdirectes.cat/v1/channel/vinagreta/hls.m3u8
+#EXTINF:-1 group-title="CATALUNYA",3Cat Verdi Clàssics
+https://directes-tv-cat.3catdirectes.cat/live-content/tem1-hls/master.m3u8
+#EXTINF:-1 group-title="CATALUNYA",La 1 Catalunya
+https://rtvelivestream.rtve.es/rtvesec/cat/la1_cat_main_dvr.m3u8
+#EXTINF:-1 group-title="CATALUNYA",La 2Cat
+https://rtvelivestream.rtve.es/rtvesec/cat/la2_cat_main_dvr.m3u8
+#EXTINF:-1 group-title="CATALUNYA",24h Catalunya
+https://ztnr.rtve.es/ztnr/4952053.m3u8
+#EXTINF:-1 group-title="CATALUNYA",Bon Dia TV
+https://directes-tv-cat.3catdirectes.cat/live-content/bondia-hls/master.m3u8
+#EXTINF:-1 group-title="CATALUNYA",betevé
+https://cdnapisec.kaltura.com/p/2346171/sp/234617100/playManifest/entryId/1_vfibi2fe/protocol/https/format/applehttp/a.m3u8?referrer=aHR0cHM6Ly9iZXRldmUuY2F0
